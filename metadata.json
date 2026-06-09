@@ -1,0 +1,6 @@
+{
+  "name": "WhatsDual WA Ganda",
+  "description": "Aplikasi Dual WhatsApp Web multi-sesi dengan fitur lengkap: Direct Chat, Text Repeater, Fancy Fonts, QR Generator, dan desain futuristik Glassmorphism & Claymorphism.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
